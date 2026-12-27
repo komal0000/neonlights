@@ -1,0 +1,1745 @@
+[
+  {
+    "slug": "ac-street-light-3",
+    "name": "Lens Model AC Street Light 36W",
+    "category": "ac-street-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "36 W"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "Use",
+        "value": "Road Light"
+      },
+      {
+        "label": "Certification",
+        "value": "CE"
+      },
+      {
+        "label": "Sensor",
+        "value": "No"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "6500K"
+      },
+      {
+        "label": "Surge protection",
+        "value": "6KV"
+      }
+    ],
+    "features": [
+      "ISO 9001:2015CE",
+      "MCPCB used for Long life",
+      "No IR Radiation",
+      "Short circuit/Overload protected"
+    ],
+    "description": [],
+    "images": [
+      "media/products/ac-street-light-3.webp"
+    ]
+  },
+  {
+    "slug": "street-light",
+    "name": "Lens Model AC Street Light 100W",
+    "category": "ac-street-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "100 W"
+      },
+      {
+        "label": "Input voltage",
+        "value": "85-275"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "Use",
+        "value": "Road Light"
+      },
+      {
+        "label": "Certification",
+        "value": "CE"
+      },
+      {
+        "label": "Sensor",
+        "value": "No"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "6500K"
+      },
+      {
+        "label": "Surge protection",
+        "value": "6KV"
+      }
+    ],
+    "features": [
+      "ISO 9001:2015CE",
+      "Exceptional Brightness",
+      "Energy Efficiency",
+      "Long Lifespan",
+      "Weather Resistance",
+      "Adjustable Angles",
+      "No IR Radiation",
+      "Short circuit/Overload protected"
+    ],
+    "description": [],
+    "images": [
+      "media/products/street-light.webp"
+    ]
+  },
+  {
+    "slug": "flood-light-in-nepal",
+    "name": "Glass Model LED Flood Light 50W",
+    "category": "glass-model-flood-lights",
+    "price": 1950,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "50 W"
+      },
+      {
+        "label": "Lumens per watt",
+        "value": "160"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Input voltage",
+        "value": "110-270 VAC"
+      },
+      {
+        "label": "Input frequency",
+        "value": "50/60 Hz"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      },
+      {
+        "label": "Sensor",
+        "value": "No"
+      }
+    ],
+    "features": [
+      "90% Energy saving"
+    ],
+    "description": [],
+    "images": [
+      "media/products/flood-light-in-nepal.webp",
+      "media/products/flood-light-in-nepal-2.webp"
+    ]
+  },
+  {
+    "slug": "flood-light-50w",
+    "name": "Glass Model LED Flood Light 100W",
+    "category": "glass-model-flood-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "100 W"
+      },
+      {
+        "label": "Lumens per watt",
+        "value": "160"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Input voltage",
+        "value": "85-300 VAC"
+      },
+      {
+        "label": "Input frequency",
+        "value": "50/60 Hz"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      },
+      {
+        "label": "Sensor",
+        "value": "No"
+      }
+    ],
+    "features": [
+      "90% Energy saving"
+    ],
+    "description": [],
+    "images": [
+      "media/products/flood-light-50w.webp"
+    ]
+  },
+  {
+    "slug": "street-light-2",
+    "name": "Lens Model AC Street Light 24W",
+    "category": "ac-street-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "24 W"
+      },
+      {
+        "label": "Input voltage",
+        "value": "230"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "Use",
+        "value": "Road Light"
+      },
+      {
+        "label": "Certification",
+        "value": "CE"
+      },
+      {
+        "label": "Sensor",
+        "value": "No"
+      },
+      {
+        "label": "Colour temperature",
+        "value": "6500K"
+      },
+      {
+        "label": "Luminous flux",
+        "value": "3120"
+      },
+      {
+        "label": "Surge protection",
+        "value": "4KV"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew"
+      },
+      {
+        "label": "Light source",
+        "value": "LED"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/street-light-2.webp"
+    ]
+  },
+  {
+    "slug": "street-light-angle",
+    "name": "Street Light Angle",
+    "category": "accessories",
+    "price": 299,
+    "specs": [],
+    "features": [
+      "Fits for all watt street lights",
+      "Street light angle/Pole angle/Angle"
+    ],
+    "description": [],
+    "images": [
+      "media/products/street-light-angle.webp"
+    ]
+  },
+  {
+    "slug": "street-light-50w",
+    "name": "Lens Model AC Street Light 50W",
+    "category": "ac-street-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "50 W"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium Die-Casting"
+      },
+      {
+        "label": "Light source",
+        "value": "LED"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "Certification",
+        "value": "CE, ISO 9001:2015, ROHS, RETS"
+      },
+      {
+        "label": "Sensor",
+        "value": "No"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew Lights"
+      },
+      {
+        "label": "Input voltage",
+        "value": "85V-275V"
+      }
+    ],
+    "features": [
+      "Over-temperature protection",
+      "Ensure safety and efficiency",
+      "Equipped with a surge protection system that handles up to 6 KV",
+      "Automatically cuts off power at voltages up to 320 V",
+      "Excellent energy efficiency, and an impressive 140 LM per watt output",
+      "IP66 waterproof, ensuring reliable performance even in wet conditions"
+    ],
+    "description": [],
+    "images": [
+      "media/products/street-light-50w.webp"
+    ]
+  },
+  {
+    "slug": "on-off-photocell-sensor-day-night-10a",
+    "name": "Day and Night Photocell Sensor 10A",
+    "category": "accessories",
+    "price": 450,
+    "specs": [],
+    "features": [
+      "Easy Installation",
+      "Adjustable Sensitivity",
+      "Durable and Weatherproof",
+      "Versatile Applications"
+    ],
+    "description": [
+      "Enhance the efficiency and convenience of your lighting system with our state-of-the-art On/Off photocell sensor designed for day and night applications. This innovative sensor utilizes advanced technology to automatically control the lighting based on the ambient light levels, providing a seamless transition between day and night illumination.",
+      "With our On/Off photocell sensor, you no longer need to manually adjust your lights throughout the day. It intelligently detects the amount of natural light present and triggers the lighting system to turn on or off accordingly. Say goodbye to unnecessary energy consumption and hello to effortless lighting management."
+    ],
+    "images": [
+      "media/products/on-off-photocell-sensor-day-night-10a.webp"
+    ]
+  },
+  {
+    "slug": "on-of-photocell-sensor-day-night-6a",
+    "name": "Day and Night Photocell Sensor 6A",
+    "category": "accessories",
+    "price": 350,
+    "specs": [],
+    "features": [
+      "Easy Installation",
+      "Adjustable Sensitivity",
+      "Durable and Weatherproof",
+      "Energy-Efficient Solution",
+      "Versatile Applications"
+    ],
+    "description": [
+      "Enhance the efficiency and convenience of your lighting system with our state-of-the-art On/Off photocell sensor designed for day and night applications. This innovative sensor utilizes advanced technology to automatically control the lighting based on the ambient light levels, providing a seamless transition between day and night illumination.",
+      "With our On/Off photocell sensor, you no longer need to manually adjust your lights throughout the day. It intelligently detects the amount of natural light present and triggers the lighting system to turn on or off accordingly. Say goodbye to unnecessary energy consumption and hello to effortless lighting management."
+    ],
+    "images": [
+      "media/products/on-of-photocell-sensor-day-night-6a.webp"
+    ]
+  },
+  {
+    "slug": "flood-light-3",
+    "name": "Flood Light 50W",
+    "category": "glass-model-flood-lights",
+    "price": 1800,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "50 W"
+      },
+      {
+        "label": "Model",
+        "value": "Glass"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew Lights"
+      },
+      {
+        "label": "Light source",
+        "value": "LED"
+      },
+      {
+        "label": "Light colour",
+        "value": "White"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium Die-Casting"
+      }
+    ],
+    "features": [],
+    "description": [
+      "Our flood light offers versatile installation options, allowing you to mount it on walls, poles, or other suitable surfaces. The adjustable bracket provides flexibility in directing the light exactly where it's needed, ensuring maximum coverage and eliminating dark spots.",
+      "Furthermore, if you need dependable tower lighting, our 50W Flood Light is an excellent choice. Its wide beam angle and high brightness effectively illuminate towers, allowing for easier identification and improved visibility for aviation, telecommunications, and other tower-related applications."
+    ],
+    "images": [
+      "media/products/flood-light-3.webp",
+      "media/products/flood-light-3-2.webp"
+    ]
+  },
+  {
+    "slug": "flood-light-2",
+    "name": "Flood Light 100W",
+    "category": "glass-model-flood-lights",
+    "price": 2950,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "100 W"
+      },
+      {
+        "label": "Model",
+        "value": "Glass Model"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew Lights"
+      },
+      {
+        "label": "Light source",
+        "value": "LED"
+      },
+      {
+        "label": "Light colour",
+        "value": "White"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium Die Casting"
+      }
+    ],
+    "features": [],
+    "description": [
+      "Our flood light offers versatile installation options, allowing you to mount it on walls, poles, or other suitable surfaces. The adjustable bracket provides flexibility in directing the light exactly where it’s needed, ensuring maximum coverage and eliminating dark spots.",
+      "Furthermore, if you need dependable tower lighting, our 100W Flood Light is an excellent choice. Its wide beam angle and high brightness effectively illuminate towers, allowing for easier identification and improved visibility for aviation, telecommunications, and other tower-related applications."
+    ],
+    "images": [
+      "media/products/flood-light-2.webp",
+      "media/products/flood-light-2-2.webp",
+      "media/products/flood-light-2-3.webp"
+    ]
+  },
+  {
+    "slug": "tower-light-4",
+    "name": "Tower Light 400W",
+    "category": "tower-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "400 W"
+      }
+    ],
+    "features": [
+      "Long Lifespan",
+      "Energy Efficiency",
+      "Weather Resistant",
+      "Adjustable Bracket"
+    ],
+    "description": [
+      "Our flood light offers versatile installation options, allowing you to mount it on walls, poles, or other suitable surfaces. The adjustable bracket provides flexibility in directing the light exactly where it’s needed, ensuring maximum coverage and eliminating dark spots.",
+      "Furthermore, if you need dependable tower lighting, our 400W Flood Light is an excellent choice. Its wide beam angle and high brightness effectively illuminate towers, allowing for easier identification and improved visibility for aviation, telecommunications, and other tower-related applications."
+    ],
+    "images": [
+      "media/products/tower-light-4.webp"
+    ]
+  },
+  {
+    "slug": "rgb-flood-light-100w",
+    "name": "RGB Flood Light 100W",
+    "category": "rgb-flood-lights",
+    "price": 4140,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "100 W"
+      }
+    ],
+    "features": [
+      "Wireless Control",
+      "Multiple Lighting Modes",
+      "Weather-Resistant Build",
+      "Energy-Efficient",
+      "Sturdy Mounting Bracket",
+      "Durable Build",
+      "Wide Applications"
+    ],
+    "description": [
+      "Introducing our cutting-edge RGB Flood Light, a revolutionary lighting solution designed to transform your surroundings with a mesmerizing spectrum of colors. Whether you're looking to enhance the ambiance of your outdoor space, add a dynamic touch to an event, or simply elevate your everyday environment, our RGB Flood Light is the perfect choice.",
+      "Elevate your lighting game with our RGB Flood Light and infuse your world with captivating colors. Whether you're an event planner, a homeowner, or a creative enthusiast, this versatile lighting solution promises to deliver awe-inspiring experiences like never before. Illuminate, captivate, and celebrate life's moments with the brilliance of RGB technology. Order yours today and embark on a journey of light and color!"
+    ],
+    "images": [
+      "media/products/rgb-flood-light-100w.webp",
+      "media/products/rgb-flood-light-100w-2.webp"
+    ]
+  },
+  {
+    "slug": "rgb-flood-light-50w",
+    "name": "RGB Flood Light 50W",
+    "category": "rgb-flood-lights",
+    "price": 3050,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "50 W"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      }
+    ],
+    "features": [
+      "Wireless Control",
+      "Multiple Lighting Modes",
+      "Weather-Resistant Build",
+      "Energy-Efficient",
+      "Sturdy Mounting Bracket",
+      "Durable Build",
+      "Wide Applications"
+    ],
+    "description": [
+      "Introducing our cutting-edge RGB Flood Light, a revolutionary lighting solution designed to transform your surroundings with a mesmerizing spectrum of colors. Whether you’re looking to enhance the ambiance of your outdoor space, add a dynamic touch to an event, or simply elevate your everyday environment, our RGB Flood Light is the perfect choice.",
+      "Elevate your lighting game with our RGB Flood Light and infuse your world with captivating colors. Whether you’re an event planner, a homeowner, or a creative enthusiast, this versatile lighting solution promises to deliver awe-inspiring experiences like never before. Illuminate, captivate, and celebrate life’s moments with the brilliance of RGB technology. Order yours today and embark on a journey of light and color!"
+    ],
+    "images": [
+      "media/products/rgb-flood-light-50w.webp"
+    ]
+  },
+  {
+    "slug": "tower-light-3",
+    "name": "Tower Light 150W",
+    "category": "tower-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "150 W"
+      },
+      {
+        "label": "Model",
+        "value": "Glass model"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew Lights"
+      },
+      {
+        "label": "Light source",
+        "value": "LED"
+      },
+      {
+        "label": "Light colour",
+        "value": "White"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium Die Casting"
+      }
+    ],
+    "features": [],
+    "description": [
+      "Our flood light offers versatile installation options, allowing you to mount it on walls, poles, or other suitable surfaces. The adjustable bracket provides flexibility in directing the light exactly where it’s needed, ensuring maximum coverage and eliminating dark spots.",
+      "Furthermore, if you need dependable tower lighting, Our 150W Flood Light is an excellent choice. Its wide beam angle and high brightness effectively illuminate towers, allowing for easier identification and improved visibility for aviation, telecommunications, and other tower-related applications."
+    ],
+    "images": [
+      "media/products/tower-light-3.webp"
+    ]
+  },
+  {
+    "slug": "neon-tower-light-200w",
+    "name": "Tower Light 200W",
+    "category": "tower-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "200 W"
+      }
+    ],
+    "features": [
+      "100% Waterproof",
+      "ISO 9001:2015 CE",
+      "Powerful Illumination",
+      "Long Lifespan",
+      "Energy Efficiency",
+      "Weather Resistant",
+      "Adjustable Bracket"
+    ],
+    "description": [
+      "Our Tower light offers versatile installation options, allowing you to mount it on walls, poles, or other suitable surfaces. The adjustable bracket provides flexibility in directing the light exactly where it’s needed, ensuring maximum coverage and eliminating dark spots.",
+      "Furthermore, if you need dependable tower lighting, Our 200W Tower Light is an excellent choice. Its wide beam angle and high brightness effectively illuminate towers, allowing for easier identification and improved visibility for aviation, telecommunications, and other tower-related applications."
+    ],
+    "images": [
+      "media/products/neon-tower-light-200w.webp"
+    ]
+  },
+  {
+    "slug": "all-in-one-solar-street-light-40w",
+    "name": "All In One Solar Street Light 40W",
+    "category": "all-in-one-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "40 W"
+      },
+      {
+        "label": "Body material",
+        "value": "ABS"
+      },
+      {
+        "label": "Battery",
+        "value": "Life PO4 battery 3.2V/7H"
+      },
+      {
+        "label": "LED count",
+        "value": "80"
+      },
+      {
+        "label": "Solar panel",
+        "value": "12W"
+      },
+      {
+        "label": "Charging time",
+        "value": "4-6Hours"
+      },
+      {
+        "label": "Battery backup",
+        "value": "12 Hrs"
+      }
+    ],
+    "features": [
+      "With Motion Sensor and Remote"
+    ],
+    "description": [],
+    "images": [
+      "media/products/all-in-one-solar-street-light-40w.webp"
+    ]
+  },
+  {
+    "slug": "all-in-one-solar-street-light-2",
+    "name": "All In One Solar Street Light 80W",
+    "category": "all-in-one-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "80 W"
+      },
+      {
+        "label": "Body material",
+        "value": "ABS"
+      },
+      {
+        "label": "Battery",
+        "value": "Life PO4 battery 3.2V/12AH"
+      },
+      {
+        "label": "LED count",
+        "value": "160"
+      },
+      {
+        "label": "Solar panel",
+        "value": "20W"
+      },
+      {
+        "label": "Charging time",
+        "value": "4-6Hours"
+      },
+      {
+        "label": "Battery backup",
+        "value": "12 Hrs"
+      }
+    ],
+    "features": [
+      "With Motion Sensor and Remote"
+    ],
+    "description": [],
+    "images": [
+      "media/products/all-in-one-solar-street-light-2.webp"
+    ]
+  },
+  {
+    "slug": "all-in-one-solar-street-light",
+    "name": "All In One Solar Street Light 120W",
+    "category": "all-in-one-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "120 W"
+      },
+      {
+        "label": "Body material",
+        "value": "ABS"
+      },
+      {
+        "label": "Battery",
+        "value": "Life PO4 battery 3.2V/22AH"
+      },
+      {
+        "label": "LED count",
+        "value": "240"
+      },
+      {
+        "label": "Solar panel",
+        "value": "32W"
+      },
+      {
+        "label": "Charging time",
+        "value": "4-6Hours"
+      },
+      {
+        "label": "Battery backup",
+        "value": "12 Hrs"
+      }
+    ],
+    "features": [
+      "With Motion Sensor and Remote"
+    ],
+    "description": [],
+    "images": [
+      "media/products/all-in-one-solar-street-light.webp"
+    ]
+  },
+  {
+    "slug": "lens-model-flood-light",
+    "name": "Lens Model Flood Light 72W",
+    "category": "lens-model-flood-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "72 W"
+      },
+      {
+        "label": "Model",
+        "value": "LMF"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "Use",
+        "value": "Outdoor"
+      }
+    ],
+    "features": [
+      "Waterproof & IP67 Rated",
+      "Thunder Protected",
+      "Lab Tested by RETS"
+    ],
+    "description": [
+      "Introducing the Neon Brand Lens Model Flood Lights , the ultimate lighting solution for any environment. Engineered with precision and tested by RETS in Nepal."
+    ],
+    "images": [
+      "media/products/lens-model-flood-light.webp"
+    ]
+  },
+  {
+    "slug": "flood-light",
+    "name": "Lens Model Flood Light 120W",
+    "category": "lens-model-flood-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "120 W"
+      },
+      {
+        "label": "Model",
+        "value": "LMF"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "Use",
+        "value": "Outdoor"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      }
+    ],
+    "features": [
+      "Waterproof & IP67",
+      "Thunder Protected",
+      "Lab Tested by RETS"
+    ],
+    "description": [
+      "Introducing the Neon Brand Lens Model Flood Lights , the ultimate lighting solution for any environment. Engineered with precision and tested by RETS in Nepal."
+    ],
+    "images": [
+      "media/products/flood-light.webp"
+    ]
+  },
+  {
+    "slug": "all-in-one-solar-street-light-200w",
+    "name": "All In One Solar Street Light 200W",
+    "category": "all-in-one-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "200 W"
+      },
+      {
+        "label": "Battery",
+        "value": "15000mAh 3.2V lithium iron phosphate"
+      },
+      {
+        "label": "Solar panel",
+        "value": "22W, 6V polycrystalline"
+      },
+      {
+        "label": "Body material",
+        "value": "plastic (ABS)"
+      },
+      {
+        "label": "Charging time",
+        "value": "5-7 hours"
+      },
+      {
+        "label": "Discharging time",
+        "value": "10-15 hours"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Lamp size",
+        "value": "447*70*342mm"
+      },
+      {
+        "label": "Solar panel size",
+        "value": "335*360mm"
+      },
+      {
+        "label": "LED count",
+        "value": "480pcs high bright"
+      },
+      {
+        "label": "Control way",
+        "value": "light control+ radar sensor"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/all-in-one-solar-street-light-200w.webp"
+    ]
+  },
+  {
+    "slug": "all-in-one-solar-street-light-300w",
+    "name": "All In One Solar Street Light 300W",
+    "category": "all-in-one-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "300 W"
+      },
+      {
+        "label": "LED count",
+        "value": "392 pcs"
+      },
+      {
+        "label": "Battery",
+        "value": "3.2V 15000mAh"
+      },
+      {
+        "label": "Light size",
+        "value": "447*70*342mm"
+      },
+      {
+        "label": "Solar panel",
+        "value": "polysilicon 6V 25W"
+      },
+      {
+        "label": "Solar panel size",
+        "value": "335*360mm"
+      },
+      {
+        "label": "Charging time",
+        "value": "6-7H"
+      },
+      {
+        "label": "Working time",
+        "value": "12-15H"
+      },
+      {
+        "label": "Body material",
+        "value": "ABS"
+      },
+      {
+        "label": "Function",
+        "value": "light control+ radar control"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/all-in-one-solar-street-light-300w.webp"
+    ]
+  },
+  {
+    "slug": "all-in-one-solar-street-light-400w",
+    "name": "All In One Solar Street Light 400W",
+    "category": "all-in-one-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "400 W"
+      },
+      {
+        "label": "LED count",
+        "value": "539 pcs"
+      },
+      {
+        "label": "Battery",
+        "value": "3.2V 20000mAh"
+      },
+      {
+        "label": "Light size",
+        "value": "597*70*342mm"
+      },
+      {
+        "label": "Solar panel",
+        "value": "polysilicon: 6V 30W"
+      },
+      {
+        "label": "Solar panel size",
+        "value": "335*510mm"
+      },
+      {
+        "label": "Charging time",
+        "value": "6-7H"
+      },
+      {
+        "label": "Working time",
+        "value": "12-15H"
+      },
+      {
+        "label": "Body material",
+        "value": "ABS"
+      },
+      {
+        "label": "Function",
+        "value": "light control+ radar control"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/all-in-one-solar-street-light-400w.webp"
+    ]
+  },
+  {
+    "slug": "all-in-one-solar-street-light-500w",
+    "name": "All In One Solar Street Light 500W",
+    "category": "all-in-one-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "500 W"
+      },
+      {
+        "label": "LED count",
+        "value": "686 pcs"
+      },
+      {
+        "label": "Battery",
+        "value": "3.2V 30000mAh"
+      },
+      {
+        "label": "Light size",
+        "value": "677*70*342mm"
+      },
+      {
+        "label": "Solar panel",
+        "value": "polysilicon 6V 36W"
+      },
+      {
+        "label": "Solar panel size",
+        "value": "335*590mm"
+      },
+      {
+        "label": "Charging time",
+        "value": "6-7H"
+      },
+      {
+        "label": "Working time",
+        "value": "12-15H"
+      },
+      {
+        "label": "Body material",
+        "value": "ABS"
+      },
+      {
+        "label": "Function",
+        "value": "light control+ radar control"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/all-in-one-solar-street-light-500w.webp"
+    ]
+  },
+  {
+    "slug": "2in1-solar-street-light-100w",
+    "name": "Semi Integrated Solar Light 2 In 1 100W",
+    "category": "2-in-1-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "100 W"
+      },
+      {
+        "label": "Solar panel",
+        "value": "polysilicon 6V/20W"
+      },
+      {
+        "label": "Size",
+        "value": "420*350*25MM"
+      },
+      {
+        "label": "Battery",
+        "value": "3.2V/15000mAH lithium iron phosphate battery"
+      },
+      {
+        "label": "SMD lamp beads",
+        "value": "140 SMD5730 lamp beads"
+      },
+      {
+        "label": "Charging time",
+        "value": "6-8 hours"
+      },
+      {
+        "label": "Lighting duration",
+        "value": "continuous lighting for 12 hours 2-3 rainy days"
+      },
+      {
+        "label": "Lighting area",
+        "value": "200 square meters"
+      },
+      {
+        "label": "Lamp body size",
+        "value": "length 495MM * width 215MM"
+      },
+      {
+        "label": "Product function",
+        "value": "light control + remote control"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/2in1-solar-street-light-100w.webp"
+    ]
+  },
+  {
+    "slug": "2in1-solar-street-light-200w",
+    "name": "Semi Integrated Solar Light 2 In 1 200W",
+    "category": "2-in-1-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "200 W"
+      },
+      {
+        "label": "Solar panel",
+        "value": "polysilicon 6V/30W; size 630*350*25MM"
+      },
+      {
+        "label": "Battery",
+        "value": "3.2V/30000mAH lithium iron phosphate battery"
+      },
+      {
+        "label": "SMD lamp beads",
+        "value": "SMD5730 highlight lamp beads 238"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Charging time",
+        "value": "6-8 hours"
+      },
+      {
+        "label": "Lighting duration",
+        "value": "continuous lighting for 12 hours 2-3 rainy days"
+      },
+      {
+        "label": "Lighting area",
+        "value": "200 square meters"
+      },
+      {
+        "label": "Lamp body size",
+        "value": "length 495MM * width 215MM"
+      },
+      {
+        "label": "Product function",
+        "value": "light control + remote control"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/2in1-solar-street-light-200w.webp"
+    ]
+  },
+  {
+    "slug": "2in1-solar-street-light-300w",
+    "name": "Semi Integrated Solar Light 2 In 1 300W",
+    "category": "2-in-1-solar",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "300 W"
+      },
+      {
+        "label": "Solar panel",
+        "value": "polysilicon 6V/30W; size 630*350*25MM"
+      },
+      {
+        "label": "Battery",
+        "value": "3.2V/30000mAH lithium iron phosphate battery"
+      },
+      {
+        "label": "SMD lamp beads",
+        "value": "SMD5730 highlight lamp beads 238"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP65"
+      },
+      {
+        "label": "Charging time",
+        "value": "6-8 hours"
+      },
+      {
+        "label": "Lighting duration",
+        "value": "continuous lighting for 12 hours 2-3 rainy days"
+      },
+      {
+        "label": "Lighting area",
+        "value": "200 square meters"
+      },
+      {
+        "label": "Lamp body size",
+        "value": "length 495MM * width 215MM"
+      },
+      {
+        "label": "Product function",
+        "value": "light control + remote control"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/2in1-solar-street-light-300w.webp"
+    ]
+  },
+  {
+    "slug": "highway-light-50w",
+    "name": "Highway Light 50W",
+    "category": "highway-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "50 W"
+      },
+      {
+        "label": "Use",
+        "value": "Warehouse"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Model number",
+        "value": "HL-50W"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium"
+      },
+      {
+        "label": "Input voltage",
+        "value": "AC220-240V, 50/60Hz"
+      },
+      {
+        "label": "Operating voltage range",
+        "value": "100-305V"
+      },
+      {
+        "label": "Surge protection",
+        "value": "6KV"
+      },
+      {
+        "label": "Optics",
+        "value": "Lens for better light distribution"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to +50°C"
+      }
+    ],
+    "features": [
+      "High Performance IP 67 electronic driver ensure Zero Maintenance",
+      "Potted driver is used for vibration proof performance",
+      "Average Life L70B50 : 50000 hrs",
+      "No harmful UV & IR radiations"
+    ],
+    "description": [],
+    "images": [
+      "media/products/highway-light-50w.webp"
+    ]
+  },
+  {
+    "slug": "highway-light",
+    "name": "Highway Light 100W",
+    "category": "highway-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "100 W"
+      },
+      {
+        "label": "Use",
+        "value": "Warehouse"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Model number",
+        "value": "LL-100W"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium"
+      },
+      {
+        "label": "Input voltage",
+        "value": "AC220-240V, 50/60Hz"
+      },
+      {
+        "label": "Operating voltage range",
+        "value": "100-305V"
+      },
+      {
+        "label": "Surge protection",
+        "value": "6KV"
+      },
+      {
+        "label": "Optics",
+        "value": "Lens for better light distribution"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to +50°C"
+      }
+    ],
+    "features": [
+      "High Performance IP 67 electronic driver ensure Zero Maintenance",
+      "Potted driver is used for vibration proof performance",
+      "Average Life L70B50 : 50000 hrs",
+      "No harmful UV & IR radiations"
+    ],
+    "description": [],
+    "images": [
+      "media/products/highway-light.webp"
+    ]
+  },
+  {
+    "slug": "highway-light-150w",
+    "name": "Highway Light 150W",
+    "category": "highway-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "150 W"
+      },
+      {
+        "label": "Use",
+        "value": "Warehouse"
+      },
+      {
+        "label": "Light colour",
+        "value": "Cool White"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Model number",
+        "value": "LL-150W"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium"
+      },
+      {
+        "label": "Input voltage",
+        "value": "AC220-240V, 50/60Hz"
+      },
+      {
+        "label": "Operating voltage range",
+        "value": "100-305V"
+      },
+      {
+        "label": "Surge protection",
+        "value": "6KV"
+      },
+      {
+        "label": "Optics",
+        "value": "Lens for better light distribution"
+      },
+      {
+        "label": "Operating temperature",
+        "value": "-10°C to +50°C"
+      }
+    ],
+    "features": [
+      "High Performance IP 67 electronic driver ensure Zero Maintenance",
+      "Potted driver is used for vibration proof performance",
+      "Average Life L70B50 : 50000 hrs",
+      "No harmful UV & IR radiations"
+    ],
+    "description": [],
+    "images": [
+      "media/products/highway-light-150w.webp"
+    ]
+  },
+  {
+    "slug": "led-flood-light-back-choke-50w",
+    "name": "Back Choke Flood Light 50W",
+    "category": "back-choke-flood-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "50 W"
+      },
+      {
+        "label": "Model number",
+        "value": "BCFL-50W"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium"
+      },
+      {
+        "label": "Light colour",
+        "value": "Pure White"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew Lights"
+      },
+      {
+        "label": "Use",
+        "value": "Warehouse"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/led-flood-light-back-choke-50w.webp"
+    ]
+  },
+  {
+    "slug": "back-choke-flood-light-100w",
+    "name": "Back Choke Flood Light 100W",
+    "category": "back-choke-flood-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "100 W"
+      },
+      {
+        "label": "Model number",
+        "value": "BCFL-100W"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium"
+      },
+      {
+        "label": "Light colour",
+        "value": "Pure White"
+      },
+      {
+        "label": "IP rating",
+        "value": "IP66"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew Lights"
+      },
+      {
+        "label": "Use",
+        "value": "Warehouse"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/back-choke-flood-light-100w.webp"
+    ]
+  },
+  {
+    "slug": "big-dipper-light",
+    "name": "Big Dipper Light",
+    "category": "stage-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Light source",
+        "value": "LED"
+      },
+      {
+        "label": "Input voltage",
+        "value": "100-240VAC"
+      },
+      {
+        "label": "Operating Frequency",
+        "value": "50/60Hz"
+      },
+      {
+        "label": "Power",
+        "value": "180W"
+      },
+      {
+        "label": "Number Of Bulbs",
+        "value": "54"
+      },
+      {
+        "label": "Light colour",
+        "value": "RGB"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/big-dipper-light.webp", "media/products/big-dipper-light-2.webp"
+    ]
+  },
+  {
+    "slug": "2-in-1-flood-light",
+    "name": "2 In 1 Flood Light",
+    "category": "glass-model-flood-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Body material",
+        "value": "Aluminium"
+      },
+      {
+        "label": "Light source",
+        "value": "LED"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew Lights"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/2-in-1-flood-light.webp"
+    ]
+  },
+  {
+    "slug": "led-bulb",
+    "name": "LED Bulb",
+    "category": "bulbs-and-tubes",
+    "price": null,
+    "specs": [
+      {
+        "label": "Available power",
+        "value": "3W, 5W, 7W, 15W, 18W, 20W, 30W, 40W, 50W"
+      },
+      {
+        "label": "Minimum order",
+        "value": "100PCS"
+      },
+      {
+        "label": "Input voltage",
+        "value": "85-265"
+      },
+      {
+        "label": "Lumens per watt",
+        "value": "110"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/led-bulb.webp"
+    ]
+  },
+  {
+    "slug": "charging-bulb",
+    "name": "Charging Bulb",
+    "category": "bulbs-and-tubes",
+    "price": null,
+    "specs": [
+      {
+        "label": "Available power",
+        "value": "9W, 12W, 15W"
+      },
+      {
+        "label": "Battery",
+        "value": "1800MAH"
+      },
+      {
+        "label": "Charging time",
+        "value": "4-6Hrs"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/charging-bulb.webp"
+    ]
+  },
+  {
+    "slug": "led-surface-panel-light",
+    "name": "LED Surface Panel Light",
+    "category": "panel-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Available power",
+        "value": "6W, 12W, 18W"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      },
+      {
+        "label": "Lumens per watt",
+        "value": "100"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/led-surface-panel-light.webp"
+    ]
+  },
+  {
+    "slug": "council-panel-light",
+    "name": "Concealed Panel Light",
+    "category": "panel-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Available power",
+        "value": "4W, 8W, 15W, 22W"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      },
+      {
+        "label": "Minimum order",
+        "value": "100PCS"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/council-panel-light.webp"
+    ]
+  },
+  {
+    "slug": "rgb-surface-light",
+    "name": "RGB Surface Light",
+    "category": "panel-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Available power",
+        "value": "6+3W, 12+4W"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/rgb-surface-light.webp"
+    ]
+  },
+  {
+    "slug": "rgb-council-light",
+    "name": "RGB Concealed Light",
+    "category": "panel-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Available power",
+        "value": "6+3, 12+4"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      }
+    ],
+    "features": [],
+    "description": [],
+    "images": [
+      "media/products/rgb-council-light.webp",
+      "media/products/rgb-council-light-2.webp"
+    ]
+  },
+  {
+    "slug": "tube-light",
+    "name": "Tube Light",
+    "category": "bulbs-and-tubes",
+    "price": null,
+    "specs": [
+      {
+        "label": "Available power",
+        "value": "18W, 20W"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years"
+      },
+      {
+        "label": "Size",
+        "value": "4 FT"
+      },
+      {
+        "label": "Lumens per watt",
+        "value": "110"
+      }
+    ],
+    "features": [
+      "(Cool White 6500k, Pack of 4) - Wall/Ceiling Mountable"
+    ],
+    "description": [],
+    "images": [
+      "media/products/tube-light.webp"
+    ]
+  },
+  {
+    "slug": "tower-light-2",
+    "name": "Tower Light 300W",
+    "category": "tower-lights",
+    "price": null,
+    "specs": [
+      {
+        "label": "Power",
+        "value": "300 W"
+      },
+      {
+        "label": "Brand",
+        "value": "NeoNew Lights"
+      },
+      {
+        "label": "Light source",
+        "value": "LED"
+      },
+      {
+        "label": "Light colour",
+        "value": "White"
+      },
+      {
+        "label": "Lens Type",
+        "value": "Glass"
+      },
+      {
+        "label": "Body material",
+        "value": "Aluminium Die-Casting"
+      }
+    ],
+    "features": [],
+    "description": [
+      "Power & Energy-saving: The LED floodlights can produce up to 10000lm brightness",
+      "Save more than 80% electricity, It’s much lower consumption comparing with traditional halogen outdoor lamps, no longer worry about high electricity costs."
+    ],
+    "images": [
+      "media/products/tower-light-2.webp"
+    ]
+  }
+]
