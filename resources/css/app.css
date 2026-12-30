@@ -285,15 +285,30 @@ button, input, select, textarea { font: inherit; color: inherit; border-radius: 
 .ask :focus-visible { outline-color: var(--sun); box-shadow: none; }
 
 /* Meeting calendar */
-.picker { display: grid; gap: 1.1rem; }
-.picker button { min-height: 2.9rem; padding: 0 .25rem; border: 0; border-radius: 0; background: var(--paper); color: var(--night); font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; cursor: pointer; transition: background-color .2s; }
+.meet { background: var(--ground); }
+.meet .form { padding: clamp(1.1rem, 3vw, 2.25rem); border-radius: 0; background: var(--paper); }
+.meet .field :is(input, select, textarea) { background: var(--ground); }
+.meet :is(.field-error, .form-error) { color: var(--error); }
+.meet .contact-lines a:hover { color: inherit; text-decoration: underline; }
+.meet .field :is(input, textarea) { scroll-margin-top: 10rem; }
+.waiting > .button, .waiting > .field:not(:has(.picker)) { display: none; }
+.picker { display: grid; gap: 1rem; }
+.picker h2 { margin-right: auto; font-size: clamp(1.4rem, 2.2vw, 1.75rem); }
+.picker h3 { margin-top: 1rem; font-size: 1.25rem; }
+.picker-month { display: flex; align-items: center; gap: .25rem; }
+.picker button { min-height: 2.9rem; padding: 0 .25rem; border: 0; border-radius: 0; background: var(--ground); color: inherit; font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer; transition: background-color .2s; }
 .picker button:hover { background: var(--mist-2); }
-.picker button:disabled { background: none; color: inherit; font-weight: 400; opacity: .5; cursor: default; }
-.picker [aria-pressed=true], .picker [aria-pressed=true]:hover { background: var(--sun); }
-.picker-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: .3rem; }
-.picker-days span { font-size: 1rem; font-weight: 500; text-align: center; }
-.picker-times { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.4rem, 1fr)); gap: .3rem; }
-.picker-chosen { font-weight: 600; }
+.picker button:disabled { background: none; font-weight: 400; opacity: .4; cursor: default; }
+.picker [aria-pressed=true], .picker [aria-pressed=true]:hover { background: var(--night); color: var(--paper); }
+.picker .picker-arrow { display: grid; place-items: center; width: 2.9rem; background: none; }
+.picker .picker-arrow:hover:enabled { background: var(--ground); }
+.picker-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: .4rem; }
+.picker-days button { min-height: clamp(2.75rem, 4.6vw, 3.9rem); }
+.picker-days span { padding-bottom: .25rem; font-size: 1rem; text-align: center; opacity: .75; }
+.picker-times { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; scroll-margin-block: 7rem 1.5rem; }
+.picker-chosen { margin-top: 1rem; font-size: 1.125rem; font-weight: 600; }
+.picker [hidden] { display: none; }
+@media (max-width: 30rem) { .picker-times { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 48.01rem) { .ask-grid > div:first-child:has(+ .form, + .booked) { position: sticky; top: 7rem; } }
 .booked { scroll-margin-top: 7rem; display: grid; gap: 1rem; padding: clamp(1.5rem, 3vw, 2.5rem); background: var(--paper); color: var(--night); font-size: 1.1875rem; overflow-wrap: anywhere; }
 .booked h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }

@@ -1,13 +1,14 @@
 <x-layout title="Book a meeting" description="Book a free 15 minute video call with our team. Choose a day and a time that suits you.">
-    <section class="ask ask-page">
+    <section class="ask-page meet">
         <div class="wrap ask-grid">
             <div>
                 <h1>Book a meeting</h1>
-                <p>A free {{ \App\Models\Meeting::MINUTES }} minute video call with our team. Choose a day and a time. Our team sends you the link before the call.</p>
+                <p>Choose a day and a time that suits you. The call is free.</p>
                 <ul class="ticks">
-                    <li>Choose the right light for your road or building</li>
-                    <li>Plan a large order or a tender</li>
-                    <li>Ask about installation and repair</li>
+                    <li>{{ \App\Models\Meeting::MINUTES }} minutes</li>
+                    <li>Online video call, works in any browser</li>
+                    <li>Times are in Nepal time (GMT+5:45)</li>
+                    <li>Our team sends you the link before the call</li>
                 </ul>
                 <x-contact-lines />
             </div>
