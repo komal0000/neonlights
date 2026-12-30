@@ -31,7 +31,7 @@ class SiteTest extends TestCase
 
     public function test_every_public_page_opens(): void
     {
-        $urls = collect(['/', '/products', '/quote', '/contact', '/blog', '/sitemap.xml', '/thank-you'])
+        $urls = collect(['/', '/products', '/quote', '/contact', '/book-a-meeting', '/blog', '/sitemap.xml', '/thank-you'])
             ->concat(Page::published()->where('slug', '!=', 'home')->pluck('slug')->map(fn ($s) => '/'.$s))
             ->concat(Category::all()->map->url())
             ->concat(Product::all()->map->url())

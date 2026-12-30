@@ -6,6 +6,7 @@
                 <p>Call us, write on WhatsApp, or send a message here.</p>
                 <x-contact-lines />
                 <p>{{ setting('site.hours') }}</p>
+                <p><a class="more" href="{{ route('meetings.create') }}">Book a video call with our team</a></p>
             </div>
             <x-enquiry-form type="contact" />
         </div>

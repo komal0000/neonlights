@@ -27,7 +27,10 @@
         </form>
     </div>
     <section class="wrap listing" aria-label="Products">
-        @if ($products->isEmpty())
+        @if ($pages->isNotEmpty())
+            <div class="finder-list found">@foreach ($pages as $page)<a href="{{ $page['url'] }}"><span><strong>{{ $page['title'] }}</strong>{{ $page['note'] }}</span></a>@endforeach</div>
+        @endif
+        @if ($products->isEmpty() && $pages->isEmpty())
             <div class="empty">
                 <h2>No light found</h2>
                 <p>Try a shorter word, or ask us. We may still have it.</p>

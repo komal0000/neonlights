@@ -1,3 +1,6 @@
+import './meeting';
+import './search';
+
 const root = document.documentElement;
 root.classList.add('js');
 
@@ -66,6 +69,15 @@ const seen = new IntersectionObserver((entries) => {
     });
 }, { rootMargin: '0px 0px -8% 0px' });
 document.querySelectorAll('[data-reveal]').forEach((element) => seen.observe(element));
+
+// The WhatsApp button must not lie on a form; next to the form there is a WhatsApp link.
+const chat = document.querySelector('.chat');
+const forms = new Map();
+const formSeen = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => forms.set(entry.target, entry.isIntersecting));
+    chat.classList.toggle('away', [...forms.values()].some(Boolean));
+}, { rootMargin: '0px 0px -10% 0px' });
+if (chat) document.querySelectorAll('.form').forEach((form) => formSeen.observe(form));
 
 // Numbers count up when they come into view; words like "IP66" stay as they are.
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

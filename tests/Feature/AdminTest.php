@@ -59,7 +59,7 @@ class AdminTest extends TestCase
     {
         $this->actingAs($this->admin);
         $this->assertFileExists(public_path('css/filament/filament/app.css'), 'Run: php artisan filament:upgrade');
-        foreach (['', '/enquiries', '/products', '/products/create', '/categories', '/pages', '/pages/create', '/posts', '/posts/create', '/services', '/projects', '/faqs', '/testimonials', '/clients', '/site-settings', '/menus', '/redirects', '/users', '/profile'] as $path) {
+        foreach (['', '/enquiries', '/meetings', '/products', '/products/create', '/categories', '/pages', '/pages/create', '/posts', '/posts/create', '/services', '/projects', '/faqs', '/testimonials', '/clients', '/site-settings', '/menus', '/redirects', '/users', '/profile'] as $path) {
             $this->get('/admin'.$path)->assertOk();
         }
     }

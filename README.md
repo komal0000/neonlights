@@ -15,6 +15,8 @@ Laravel 13 and Filament 5. The public site has no cart or customer login: visito
 - PHP 8.3 or newer with the `zip` extension, and the `mysqldump` program.
 - In `.env`: `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL=https://neonlightsnepal.com`, `SESSION_SECURE_COOKIE=true`, the database, and the `MAIL_*` values of a real mailbox. With `MAIL_MAILER=log` no email goes out.
 - In the admin panel, Site settings: fill in "Send quotes and messages to". While it is empty, no email is sent.
+- Meetings: visitors do not get a video call link by themselves. Staff send it to each visitor. To send it automatically, fill in "Video call room for meetings" in Site settings; then it goes in the confirmation email.
+- Behind a proxy such as Cloudflare: set `trustProxies` in `bootstrap/app.php`, or all visitors share one daily limit for meetings.
 - One cron job, or the daily backup does not run: `* * * * * cd /path/to/site && php artisan schedule:run >> /dev/null 2>&1`
 
 ## Backup

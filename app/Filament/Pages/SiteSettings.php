@@ -34,6 +34,7 @@ class SiteSettings extends SettingsPage
                 TextInput::make('whatsapp')->label('WhatsApp number')->tel()->required()->maxLength(30)->helperText('With country code: +977...'),
                 TextInput::make('email')->label('Public email')->email()->required()->maxLength(150),
                 TextInput::make('quote_email')->label('Send quotes and messages to')->email()->maxLength(150)->helperText('Empty: no email is sent. They are always in the admin panel.'),
+                TextInput::make('meeting_url')->label('Video call room for meetings')->url()->maxLength(500)->helperText('Your own Google Meet or Zoom link. If you fill it in, it goes in the confirmation email of every meeting. Empty: no link is sent, and your team sends one to each visitor.'),
                 TextInput::make('hours')->label('Opening hours')->maxLength(100),
                 Repeater::make('offices')->columnSpanFull()->columns(2)->defaultItems(0)->collapsed()->addActionLabel('Add office')->itemLabel(fn (array $state) => $state['name'] ?? null)->schema([
                     TextInput::make('name')->required()->maxLength(80),

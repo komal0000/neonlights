@@ -6,6 +6,7 @@
                 <p>Tell us which light and how many. We call you back with a price. You do not pay anything now.</p>
                 <x-contact-lines />
                 <p>{{ setting('site.hours') }}</p>
+                <p><a class="more" href="{{ route('meetings.create') }}">Book a video call with our team</a></p>
             </div>
             <x-enquiry-form type="quote" :selected="$selected" />
         </div>

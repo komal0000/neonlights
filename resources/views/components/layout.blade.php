@@ -41,15 +41,38 @@
         <a class="logo" href="{{ route('home') }}">
             @if ($logo = media(setting('site.logo')))<img src="{{ $logo }}" alt="{{ $site }}" width="160" height="54">@else{{ $site }}@endif
         </a>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
         <nav id="menu" class="menu" aria-label="Main">
             @foreach ($header as $link)
                 <a href="{{ safe_link($link['url']) }}" @if (rtrim($link['url'], '/') === '/'.request()->segment(1)) aria-current="page" @endif>{{ $link['label'] }}</a>
             @endforeach
             <x-quote-button />
+            <a class="button quiet menu-meet" href="{{ route('meetings.create') }}">Book a meeting</a>
         </nav>
+        <div class="tools">
+            <a href="{{ route('products.index') }}#q" data-find aria-haspopup="dialog" aria-label="Search" title="Search">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.500 15.500 5 5"/></svg>
+            </a>
+            <a class="tool-meet" href="{{ route('meetings.create') }}" aria-label="Book a meeting" title="Book a meeting" @if (request()->routeIs('meetings.create')) aria-current="page" @endif>
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4zM4 10.500h16M8 3.500V7M16 3.500V7"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg>
+            </a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        </div>
     </div>
 </header>
+
+<dialog class="finder" id="finder" aria-label="Search the website" data-url="{{ route('search.suggest') }}">
+    <div class="wrap">
+        <form class="search" action="{{ route('products.index') }}" role="search">
+            <label for="find" class="sr">Search lights and pages</label>
+            <input id="find" type="search" name="q" placeholder="Search: solar 100W" maxlength="80" autocomplete="off" required>
+            <button class="button" type="submit">Search</button>
+            <button class="button quiet finder-close" type="button">Close</button>
+        </form>
+        <nav class="chips" aria-label="Product groups">@foreach ($groups as $group)<a href="{{ $group->url() }}">{{ $group->name }}</a>@endforeach</nav>
+        <div class="finder-list"></div>
+        <p role="status"></p>
+    </div>
+</dialog>
 
 <main id="main">{{ $slot }}</main>
 
@@ -70,6 +93,7 @@
         <nav aria-label="Company">
             <h2>Company</h2>
             @foreach ($footer as $link)<a href="{{ safe_link($link['url']) }}">{{ $link['label'] }}</a>@endforeach
+            <a href="{{ route('meetings.create') }}">Book a meeting</a>
         </nav>
         <nav aria-label="Social">
             <h2>Follow us</h2>

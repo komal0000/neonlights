@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\EnquiryController;
+use App\Http\Controllers\MeetingController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\PostController;
 use App\Http\Controllers\ProductController;
@@ -22,6 +23,11 @@ Route::get('/quote', [EnquiryController::class, 'quote'])->name('quote');
 Route::get('/contact', [EnquiryController::class, 'contact'])->name('contact');
 Route::post('/enquiry', [EnquiryController::class, 'store'])->middleware('throttle:5,1')->name('enquiry.store');
 Route::get('/thank-you', [EnquiryController::class, 'thanks'])->name('enquiry.thanks');
+
+Route::get('/book-a-meeting', [MeetingController::class, 'create'])->name('meetings.create');
+// The last word gives each limit its own counter; without it, typing in the search would use up the form's five tries.
+Route::post('/book-a-meeting', [MeetingController::class, 'store'])->middleware('throttle:5,1,meeting')->name('meetings.store');
+Route::get('/search/suggest', [ProductController::class, 'suggest'])->middleware('throttle:120,1,search')->name('search.suggest');
 
 Route::get('/blog', [PostController::class, 'index'])->name('posts.index');
 Route::get('/blog/{post:slug}', [PostController::class, 'show'])->name('posts.show');
