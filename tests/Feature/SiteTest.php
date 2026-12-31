@@ -29,6 +29,13 @@ class SiteTest extends TestCase
         Setting::find('site')->update(['value' => [...Setting::group('site'), ...$values]]);
     }
 
+    public function test_call_now_number_and_tab_icon_come_from_the_admin_panel(): void
+    {
+        $this->get('/')->assertSee('href="tel:9802025849"', false)->assertSee('favicon.png', false);
+        $this->setSite(['call_number' => '+977 9800-000000', 'favicon' => 'media/uploads/icon.png']);
+        $this->get('/')->assertSee('href="tel:+9779800000000"', false)->assertSee('media/uploads/icon.png', false)->assertDontSee('favicon.png', false);
+    }
+
     public function test_every_public_page_opens(): void
     {
         $urls = collect(['/', '/products', '/quote', '/contact', '/book-a-meeting', '/blog', '/sitemap.xml', '/thank-you'])

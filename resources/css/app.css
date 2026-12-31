@@ -67,6 +67,8 @@ button, input, select, textarea { font: inherit; color: inherit; border-radius: 
 .tools a { display: grid; place-items: center; width: 2.9rem; height: 2.9rem; border-radius: 0; transition: background-color .2s; }
 .tools a:hover, .tools [aria-current] { background: var(--sun); }
 .menu .menu-meet { display: none; }
+.tools .tool-call { display: flex; align-items: center; gap: .4rem; width: auto; padding-inline: .75rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+@media (max-width: 30rem) { .tool-call span { display: none; } }
 .finder { width: 100%; max-width: none; margin: 0; padding: 0; border: 0; background: var(--paper); color: inherit; max-height: 100dvh; overflow-y: auto; }
 .finder::backdrop { background: #000; opacity: .6; }
 .finder .wrap { display: grid; gap: 1.25rem; max-width: 66rem; padding-block: 1.5rem 1.75rem; }

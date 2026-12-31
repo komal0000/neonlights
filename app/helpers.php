@@ -3,6 +3,9 @@
 use App\Models\Setting;
 
 /** A value from the admin settings, e.g. setting('site.name'). */
+/** The "Call now" number while the admin panel has none. */
+const CALL_NUMBER = '980-2025849';
+
 function setting(string $key, mixed $default = null): mixed
 {
     [$group, $path] = explode('.', $key, 2);

@@ -26,11 +26,13 @@ class SiteSettings extends SettingsPage
                 TextInput::make('name')->label('Website name')->required()->maxLength(80),
                 TextInput::make('company')->label('Legal company name')->maxLength(120),
                 Fields::image('logo', 'Logo'),
+                Fields::image('favicon', 'Browser tab icon (favicon)')->helperText('A square picture works best. Empty: the standard icon.'),
                 Textarea::make('footer_text')->label('Text at the bottom of each page')->rows(2)->maxLength(200)->columnSpanFull(),
                 Toggle::make('show_prices')->label('Show prices')->helperText('Products without a price still say "Ask for a price".'),
             ]),
             Section::make('Contact')->columns(2)->schema([
                 Repeater::make('phones')->label('Phone numbers')->simple(TextInput::make('phone')->tel()->required()->maxLength(30))->minItems(1)->maxItems(4)->addActionLabel('Add number'),
+                TextInput::make('call_number')->label('"Call now" button number')->tel()->maxLength(30)->placeholder(CALL_NUMBER)->helperText('Empty: '.CALL_NUMBER.'.'),
                 TextInput::make('whatsapp')->label('WhatsApp number')->tel()->required()->maxLength(30)->helperText('With country code: +977...'),
                 TextInput::make('email')->label('Public email')->email()->required()->maxLength(150),
                 TextInput::make('quote_email')->label('Send quotes and messages to')->email()->maxLength(150)->helperText('Empty: no email is sent. They are always in the admin panel.'),

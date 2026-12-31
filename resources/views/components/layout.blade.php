@@ -20,7 +20,8 @@
     <meta property="og:site_name" content="{{ $site }}">
     @if ($share)<meta property="og:image" content="{{ $share }}">@endif
     <meta name="theme-color" content="#dee5e4">
-    <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
+    <link rel="icon" href="{{ media(setting('site.favicon')) ?? asset('favicon.png') }}">
+    <link rel="apple-touch-icon" href="{{ media(setting('site.favicon')) ?? asset('favicon.png') }}">
     @fonts
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     {{-- The at-sign stands alone because Blade reads the whole word as a command. --}}
@@ -49,6 +50,11 @@
             <a class="button quiet menu-meet" href="{{ route('meetings.create') }}">Book a meeting</a>
         </nav>
         <div class="tools">
+            @php $call = setting('site.call_number', CALL_NUMBER) @endphp
+            <a class="tool-call" href="tel:{{ preg_replace('/[^0-9+]/', '', $call) }}" aria-label="Call now: {{ $call }}" title="Call {{ $call }}">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+                <span>Call now</span>
+            </a>
             <a href="{{ route('products.index') }}#q" data-find aria-haspopup="dialog" aria-label="Search" title="Search">
                 <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.500 15.500 5 5"/></svg>
             </a>

@@ -30,7 +30,7 @@ class AdminPanelProvider extends PanelProvider
             ->login()
             ->profile()
             ->brandName(fn () => setting('site.name', 'Website').' admin')
-            ->favicon(asset('favicon.ico'))
+            ->favicon(fn () => media(setting('site.favicon')) ?? asset('favicon.ico'))
             ->colors([
                 'primary' => Color::hex('#b98900'),
             ])
