@@ -33,7 +33,7 @@ class SiteTest extends TestCase
     {
         $this->get('/')->assertSee('href="tel:9802025849"', false)->assertSee('favicon.png', false);
         $this->setSite(['call_number' => '+977 9800-000000', 'favicon' => 'media/uploads/icon.png']);
-        $this->get('/')->assertSee('href="tel:+9779800000000"', false)->assertSee('media/uploads/icon.png', false)->assertDontSee('favicon.png', false);
+        $this->get('/')->assertSee('href="tel:+9779800000000"', false)->assertSee('class="dial" href="tel:+9779800000000"', false)->assertSee('media/uploads/icon.png', false)->assertDontSee('favicon.png', false);
     }
 
     public function test_every_public_page_opens(): void

@@ -398,7 +398,8 @@ button, input, select, textarea { font: inherit; color: inherit; border-radius: 
 .foot :focus-visible { outline-color: var(--paper); }
 
 .chat { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 15; display: grid; place-items: center; width: 3.75rem; height: 3.75rem; border-radius: 50%; background: #25d366; color: #fff; transition: background-color .2s, transform .3s var(--ease); }
-.chat.away { visibility: hidden; }
+.chat.away, .dial:has(+ .chat.away) { visibility: hidden; }
+.dial { display: none; }
 .chat:hover { background: #1ebe5b; transform: scale(1.08); }
 .chat::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50%; background: #25d366; opacity: 0; }
 
@@ -578,5 +579,13 @@ button, input, select, textarea { font: inherit; color: inherit; border-radius: 
     .rich td, .rich th { padding: .6rem; font-size: .9375rem; line-height: 1.35; }
     .offices address { font-size: 1.0625rem; }
     .foot-legal { padding-bottom: 5.5rem; }
-    .chat { width: 3.25rem; height: 3.25rem; right: 1rem; bottom: 1rem; }
+}
+/* On a phone a call button stands above the WhatsApp button. */
+@media (max-width: 48rem) {
+    .chat, .dial { width: 3.25rem; height: 3.25rem; right: 1rem; bottom: 1rem; box-shadow: 0 0 0 2px #fff; }
+    .chat svg { width: 1.625rem; height: 1.625rem; }
+    .dial { position: fixed; bottom: 5rem; z-index: 15; display: grid; place-items: center; border-radius: 50%; background: var(--sun); color: var(--night); }
+    .dial:active { background: #eab308; }
+    .dial svg { fill: currentColor; }
+    .foot-legal { padding-bottom: 8.75rem; }
 }
